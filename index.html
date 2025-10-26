@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahad – The Artist Who Conquered the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎨 Ahad — The Artist Who Conquered the World 🌍</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Ahad</h2>
+        <p>
+            Ahad was a boy with a dream — to paint emotions the world had forgotten. 
+            From humble beginnings, his art became a universal language of hope and color.
+        </p>
+    </section>
+
+    <section id="journey">
+        <h2>Ahad’s Journey</h2>
+        <p>
+            Each brushstroke was a heartbeat, each canvas a whisper to the soul. 
+            Follow Ahad’s incredible journey of creativity, courage, and compassion.
+        </p>
+        <button onclick="showQuote()">Get Inspired ✨</button>
+        <p id="quote"></p>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://picsum.photos/seed/painting1/300" alt="Ahad's Art 1">
+            <img src="https://picsum.photos/seed/painting2/300" alt="Ahad's Art 2">
+            <img src="https://picsum.photos/seed/painting3/300" alt="Ahad's Art 3">
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Want to collaborate or learn more? Reach out below.</p>
+        <form onsubmit="return sendMessage()">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Ahad’s Open Source Art | Licensed under <a href="https://opensource.org/licenses/MIT" target="_blank">MIT License</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
